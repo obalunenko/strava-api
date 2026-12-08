@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/go-openapi/errors v0.22.9
 	github.com/go-openapi/runtime v0.33.5
-	github.com/go-openapi/strfmt v0.27.4
+	github.com/go-openapi/strfmt v0.27.5
 	github.com/go-openapi/swag/conv v0.29.3
 	github.com/go-openapi/swag/jsonutils v0.29.3
 	github.com/go-openapi/swag/stringutils v0.29.2
@@ -39,7 +39,7 @@ require (
 	go.opentelemetry.io/otel/metric v1.47.0 // indirect
 	go.opentelemetry.io/otel/trace v1.47.0 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/net v0.62.0 // indirect
+	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
 )
